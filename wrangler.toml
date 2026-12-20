@@ -1,5 +1,5 @@
 name = "steady-x402-api"
-main = "src/index.js"
+main = "index.js"
 compatibility_date = "2026-12-01"
 compatibility_flags = ["nodejs_compat"]
 
