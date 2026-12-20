@@ -1,0 +1,24 @@
+{
+  "name": "steady-x402-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node src/node.js",
+    "test": "node test/local-test.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@coinbase/x402": "latest",
+    "@noble/hashes": "latest",
+    "@x402/core": "latest",
+    "@x402/evm": "latest",
+    "@x402/extensions": "latest",
+    "@x402/hono": "latest",
+    "hono": "latest"
+  },
+  "devDependencies": {
+    "@hono/node-server": "latest",
+    "wrangler": "latest"
+  }
+}

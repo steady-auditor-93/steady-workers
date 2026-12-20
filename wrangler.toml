@@ -1,0 +1,11 @@
+name = "steady-checkout"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# R2 bucket creation is unavailable on the temporary preview account;
+# product zips are embedded via files-embedded.js until a permanent
+# account enables R2 (then add [[r2_buckets]] binding FILES and upload).
+
+[[kv_namespaces]]
+binding = "USED"
+id = "a3942b019c0a42039e69e7223b63d61e"
