@@ -29,3 +29,4 @@ npm install && npx wrangler deploy
 ```bash
 npx wrangler deploy -c wrangler-checkout.toml
 ```
+## Workers Builds两个 Worker 已通过 Cloudflare Workers Builds 连接本仓库，推送到 `main` 分支会自动构建部署。
