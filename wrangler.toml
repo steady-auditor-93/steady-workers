@@ -1,0 +1,14 @@
+name = "steady-x402-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+PAY_TO = "0x3AA4Fe1DA5Df8EECeb15a345f34C84C4b75B4F62"
+FACILITATOR_URL = "https://facilitator.payai.network"
+
+# Optional secrets for Coinbase CDP facilitator (needed for CDP Bazaar indexing):
+#   wrangler secret put CDP_API_KEY_ID
+#   wrangler secret put CDP_API_KEY_SECRET
+# Without them the service settles via the PayAI facilitator (no account needed)
+# and lists in the PayAI Bazaar after the first verified payment.
